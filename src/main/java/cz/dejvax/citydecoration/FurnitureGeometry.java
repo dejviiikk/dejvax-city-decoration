@@ -35,6 +35,18 @@ public final class FurnitureGeometry {
  OBJECTS.put("platform_paving", new ObjectShape(false, false, false, new double[][][] {new double[][] {{0,0,0,16,8,16}}}));
  OBJECTS.put("platform_edge", new ObjectShape(false, false, false, new double[][][] {new double[][] {{0,0,0,16,7.8,16},{0,7.8,0,16,8,4}}}));
  OBJECTS.put("tram_information_board", new ObjectShape(false, false, true, new double[][][] {new double[][] {{6,0,6,10,2,10},{7,2,7,9,16,9}},new double[][] {{1,0,6,15,16,9},{2,1,5.8,14,13,6},{2,13,5.7,14,15,6}}}));
+ OBJECTS.put("glass_bus_shelter", new ObjectShape(false, false, false, new double[][][] {new double[][] {{0,0,13,2,16,15},{14,0,13,16,16,15},{1,7,9,15,9,13}},new double[][] {{0,0,13,2,16,15},{14,0,13,16,16,15},{2,0,14,14,16,15}},new double[][] {{0,0,13,2,6,15},{14,0,13,16,6,15},{0,6,0,16,8,16}}}));
+ OBJECTS.put("park_bench", new ObjectShape(false, false, false, new double[][][] {new double[][] {{1,7,4,15,9,6},{1,7,7,15,9,9},{1,7,10,15,9,12},{1,10,12,15,12,14},{1,13,12,15,15,14},{2,0,4,4,7,13},{12,0,4,14,7,13},{0,9,4,1,12,13},{15,9,4,16,12,13}}}));
+ OBJECTS.put("steel_litter_bin", new ObjectShape(false, false, false, new double[][][] {new double[][] {{3,0,3,13,2,13},{4,2,4,12,13,12},{3,13,3,13,15,13},{5,12,3.8,11,14,4}}}));
+ OBJECTS.put("double_bicycle_rack", new ObjectShape(false, false, false, new double[][][] {new double[][] {{2,0,4,3,13,5},{13,0,4,14,13,5},{2,0,11,3,13,12},{13,0,11,14,13,12},{2,13,4,14,14,5},{2,13,11,14,14,12}}}));
+ OBJECTS.put("protective_railing", new ObjectShape(false, false, false, new double[][][] {new double[][] {{0,0,7,2,16,9},{14,0,7,16,16,9},{0,13,7,16,15,9},{0,6,7,16,8,9}}}));
+ OBJECTS.put("reflective_bollard", new ObjectShape(false, false, false, new double[][][] {new double[][] {{5,0,5,11,2,11},{6,2,6,10,16,10},{5.9,11,5.9,10.1,14,10.1}}}));
+ OBJECTS.put("parking_meter", new ObjectShape(false, false, false, new double[][][] {new double[][] {{4,0,4,12,3,12},{6,3,6,10,16,10}},new double[][] {{3,0,4,13,13,12},{4,6,3.8,12,11,4},{9,3,3.8,11,5,4},{2,13,3,14,15,13}}}));
+ OBJECTS.put("barrier_base", new ObjectShape(false, false, false, new double[][][] {new double[][] {{3,0,4,13,14,12},{4,14,5,12,16,11}}}));
+ OBJECTS.put("barrier_arm", new ObjectShape(false, true, false, new double[][][] {new double[][] {{0,12,7,16,15,9}}}));
+ OBJECTS.put("trolley_shelter", new ObjectShape(false, false, false, new double[][][] {new double[][] {{0,0,13,2,16,15},{14,0,13,16,16,15}},new double[][] {{0,0,13,2,16,15},{14,0,13,16,16,15},{2,0,14,14,16,15}},new double[][] {{0,0,13,2,6,15},{14,0,13,16,6,15},{0,6,0,16,8,16}}}));
+ OBJECTS.put("led_street_lamp", new ObjectShape(true, false, false, new double[][][] {new double[][] {{5,0,5,11,2,11},{7,2,7,9,16,9}},new double[][] {{7,0,7,9,16,9}},new double[][] {{7,0,7,9,13,9},{3,12,1,13,14,9},{4,11,2,12,12,8}}}));
+ OBJECTS.put("twin_street_lamp", new ObjectShape(true, false, false, new double[][][] {new double[][] {{5,0,5,11,2,11},{7,2,7,9,16,9}},new double[][] {{7,0,7,9,16,9}},new double[][] {{7,0,7,9,14,9},{1,12,6,15,14,10},{1,10,5,5,12,11},{11,10,5,15,12,11}}}));
  }
  private FurnitureGeometry() {}
 }

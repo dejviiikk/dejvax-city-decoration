@@ -13,7 +13,7 @@ class ModelFormatTest {
             for (var file : files.filter(p -> p.toString().endsWith(".json")).toList()) {
                 try (var reader = Files.newBufferedReader(file)) {
                     var model = CuboidModel.fromStream(reader);
-                    assertNotNull(model.geometry(), file.toString());
+                    assertTrue(model.geometry()!=null || model.parent()!=null, file.toString());
                     count++;
                 }
             }

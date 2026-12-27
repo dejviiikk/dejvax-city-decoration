@@ -30,6 +30,18 @@
     "dejvax_city_decoration:overhead_wire",
     "dejvax_city_decoration:platform_paving",
     "dejvax_city_decoration:platform_edge",
-    "dejvax_city_decoration:tram_information_board"
+    "dejvax_city_decoration:tram_information_board",
+    "dejvax_city_decoration:glass_bus_shelter",
+    "dejvax_city_decoration:park_bench",
+    "dejvax_city_decoration:steel_litter_bin",
+    "dejvax_city_decoration:double_bicycle_rack",
+    "dejvax_city_decoration:protective_railing",
+    "dejvax_city_decoration:reflective_bollard",
+    "dejvax_city_decoration:parking_meter",
+    "dejvax_city_decoration:barrier_base",
+    "dejvax_city_decoration:barrier_arm",
+    "dejvax_city_decoration:trolley_shelter",
+    "dejvax_city_decoration:led_street_lamp",
+    "dejvax_city_decoration:twin_street_lamp"
   ]
 }

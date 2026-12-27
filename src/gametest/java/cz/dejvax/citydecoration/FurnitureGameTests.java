@@ -18,14 +18,14 @@ public class FurnitureGameTests {
         h.assertTrue(result.consumesAction(), "BlockItem must place complete furniture");
     }
 
-    @GameTest public void allThirtyItemsPlaceWithMatchingCollision(GameTestHelper h) {
-        h.assertTrue(CityDecoration.BLOCKS.size() == 30, "15 original and 15 transport items required");
+    @GameTest public void allFortyTwoItemsPlaceWithMatchingCollision(GameTestHelper h) {
+        h.assertTrue(CityDecoration.BLOCKS.size() == 42, "42 decoration items required");
         int index = 0;
         for (var entry : CityDecoration.BLOCKS.entrySet()) {
             var block = entry.getValue();
             h.assertTrue(h.getLevel().getServer().getRecipeManager().byKey(net.minecraft.resources.ResourceKey.create(
                 net.minecraft.core.registries.Registries.RECIPE, CityDecoration.id(entry.getKey()))).isPresent(), "Recipe must load in Minecraft 26.3");
-            var pos = new BlockPos(index % 5 + 1, 1, index / 5 + 1);
+            var pos = new BlockPos(index % 7 + 1, 1, index / 7 + 1);
             place(h, block, pos, Direction.NORTH);
             for (int part = 0; part < block.height(); part++) {
                 var state = h.getBlockState(pos.above(part));
@@ -38,7 +38,7 @@ public class FurnitureGameTests {
         h.runAfterDelay(5, () -> {
             int j = 0;
             for (var block : CityDecoration.BLOCKS.values()) {
-                var base = new BlockPos(j % 5 + 1, 1, j / 5 + 1);
+                var base = new BlockPos(j % 7 + 1, 1, j / 7 + 1);
                 for (int part = 0; part < block.height(); part++) h.assertBlockPresent(block, base.above(part));
                 j++;
             }
@@ -52,20 +52,19 @@ public class FurnitureGameTests {
         var pos = new BlockPos(2,1,2);
         place(h, lamp, pos, Direction.NORTH);
         place(h, modern, new BlockPos(6,1,2), Direction.EAST);
-        h.runAfterDelay(10, () -> {
+        place(h, CityDecoration.BLOCKS.get("led_street_lamp"), new BlockPos(2,1,5), Direction.NORTH);
+        place(h, CityDecoration.BLOCKS.get("twin_street_lamp"), new BlockPos(6,1,5), Direction.EAST);
+        h.startSequence().thenWaitUntil(() -> {
             h.assertTrue(Block.getDrops(h.getBlockState(pos.above(2)), h.getLevel(), h.absolutePos(pos.above(2)), null).isEmpty(), "Upper segment must have empty loot");
             h.assertTrue(Block.getDrops(h.getBlockState(pos), h.getLevel(), h.absolutePos(pos), null).size() == 1, "Base segment must drop one item");
-            for (int x : new int[]{2,6}) {
-                h.assertTrue(h.getLevel().getBrightness(LightLayer.BLOCK, h.absolutePos(new BlockPos(x,3,2))) == 15, "Lamp head emits level 15");
-                h.assertTrue(h.getLevel().getBrightness(LightLayer.BLOCK, h.absolutePos(new BlockPos(x,3,1))) >= 14, "Light must propagate into adjacent air");
+            for (int x : new int[]{2,6}) for(int z:new int[]{2,5}) {
+                h.assertTrue(h.getLevel().getBrightness(LightLayer.BLOCK, h.absolutePos(new BlockPos(x,3,z))) == 15, "Lamp head emits level 15");
+                h.assertTrue(h.getLevel().getBrightness(LightLayer.BLOCK, h.absolutePos(new BlockPos(x,3,z-1))) >= 14, "Light must propagate into adjacent air");
             }
-            h.getLevel().destroyBlock(h.absolutePos(pos.above(2)), true);
-            h.runAfterDelay(5, () -> {
+        }).thenExecute(() -> h.getLevel().destroyBlock(h.absolutePos(pos.above(2)), true)).thenWaitUntil(() -> {
                 for (int i=0;i<3;i++) h.assertBlockPresent(Blocks.AIR, pos.above(i));
                 h.assertItemEntityCountIs(lamp.asItem(), pos, 3, 1);
-                h.succeed();
-            });
-        });
+        }).thenSucceed();
     }
 
     @GameTest public void obstructedAndWetPlacementIsRejected(GameTestHelper h) {

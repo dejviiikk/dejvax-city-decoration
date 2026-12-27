@@ -18,11 +18,39 @@ public final class TransportBoardEntity extends BlockEntity {
         for (int i = 0; i < lines.length; i++) lines[i] = defaults.get(i);
     }
     public List<String> lines() { return List.copyOf(Arrays.asList(lines)); }
+    @Override public void preRemoveSideEffects(BlockPos pos,BlockState newState) {
+        if(level!=null && !level.isClientSide() && getBlockState().getBlock() instanceof TransportBoardBlock block
+                && getBlockState().getValue(FurnitureBlock.SEGMENT)==block.height()-1 && !newState.is(block)) {
+            var base=worldPosition.below(block.height()-1);
+            if(level.getBlockState(base).is(block)) {
+                var entity=level.getBlockEntity(base);
+                if(!(entity instanceof TransportBoardEntity)) {
+                    entity=new TransportBoardEntity(base,level.getBlockState(base));level.setBlockEntity(entity);
+                }
+                var backup=(TransportBoardEntity)entity;
+                for(int i=0;i<4;i++)backup.setLine(i,lines[i]);
+            }
+        }
+        super.preRemoveSideEffects(pos,newState);
+    }
     public void setLine(int index, String value) {
         if (index < 0 || index >= lines.length) throw new IllegalArgumentException("Řádek musí být 1 až 4.");
         lines[index] = BoardText.validate(value);
         setChanged();
+        backup();
         if (level != null) level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), Block.UPDATE_ALL);
+    }
+    public void backup() {
+        if(level!=null && !level.isClientSide() && getBlockState().getBlock() instanceof TransportBoardBlock block
+                && getBlockState().getValue(FurnitureBlock.SEGMENT)==block.height()-1) {
+            var base=worldPosition.below(block.height()-1);
+            if(level.getBlockState(base).is(block)) {
+                if(!(level.getBlockEntity(base) instanceof TransportBoardEntity)) level.setBlockEntity(new TransportBoardEntity(base,level.getBlockState(base)));
+                var target=(TransportBoardEntity)level.getBlockEntity(base);
+                for(int i=0;i<4;i++)target.lines[i]=lines[i];
+                target.setChanged();
+            }
+        }
     }
     @Override protected void loadAdditional(ValueInput input) {
         super.loadAdditional(input);

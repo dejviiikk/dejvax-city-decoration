@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dejvax_city_decoration:item/decoration_editor"
+  }
+}

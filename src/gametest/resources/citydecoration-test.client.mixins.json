@@ -1,0 +1,1 @@
+{"required":true,"package":"cz.dejvax.citydecoration.test","compatibilityLevel":"JAVA_25","client":["QuietTestWindowMixin","ChatMessagesAccessor"],"injectors":{"defaultRequire":1}}

@@ -24,7 +24,7 @@ fabricApi {
         createSourceSet = true
         modId = 'dejvax_city_decoration_test'
         enableGameTests = true
-        enableClientGameTests = false
+        enableClientGameTests = true
         eula = true
     }
 }

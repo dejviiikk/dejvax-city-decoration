@@ -27,8 +27,17 @@ public class TransportGameTests {
         var pos = new BlockPos(2,1,2);
         place(h, block, pos);
         var head = h.absolutePos(pos.above());
-        h.assertTrue(h.getLevel().getBlockEntity(h.absolutePos(pos)) == null, "Base must not duplicate data");
+        h.assertTrue(h.getLevel().getBlockEntity(h.absolutePos(pos)) instanceof TransportBoardEntity, "Base must hold a removal backup");
         var board = (TransportBoardEntity)h.getLevel().getBlockEntity(head);
+        // A 0.2.0 head saved only line_N fields, and block states lacked variant.
+        var oldTag=new net.minecraft.nbt.CompoundTag();oldTag.putString("id","dejvax_city_decoration:transport_board");
+        oldTag.putString("line_0","Stará zastávka");oldTag.putString("line_1","Linka 22");
+        var oldState=net.minecraft.world.level.block.state.BlockState.CODEC.parse(com.mojang.serialization.JsonOps.INSTANCE,
+            com.google.gson.JsonParser.parseString("{\"id\":\"dejvax_city_decoration:czech_bus_stop\",\"properties\":{\"facing\":\"north\",\"segment\":\"1\"}}"))
+            .getOrThrow();
+        var oldEntity=(TransportBoardEntity)BlockEntity.loadStatic(head,oldState,oldTag,h.getLevel().registryAccess());
+        h.assertTrue(oldEntity!=null&&oldEntity.lines().getFirst().equals("Stará zastávka")&&oldState.getValue(FurnitureBlock.VARIANT)==0,
+            "0.2.0 text and block state without variant must load");
         board.setLine(0,"Náměstí Míru"); board.setLine(1,"135 | Centrum");
         var saved = board.saveWithFullMetadata(h.getLevel().registryAccess());
         var restored = (TransportBoardEntity)BlockEntity.loadStatic(head, board.getBlockState(), saved, h.getLevel().registryAccess());
@@ -39,6 +48,13 @@ public class TransportGameTests {
             h.assertBlockPresent(Blocks.AIR,pos); h.assertBlockPresent(Blocks.AIR,pos.above());
             h.assertTrue(h.getLevel().getBlockEntity(head) == null, "Removed marker must not leave data");
             h.assertItemEntityCountIs(block.asItem(),pos,3,1);
+            var drops=h.getLevel().getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class,
+                new net.minecraft.world.phys.AABB(h.absolutePos(pos)).inflate(3));
+            var configured=drops.stream().map(net.minecraft.world.entity.item.ItemEntity::getItem).filter(s->s.is(block.asItem())).findFirst().orElseThrow();
+            h.assertTrue(configured.get(CityDecoration.CONFIG)!=null && configured.get(CityDecoration.CONFIG).lines().getFirst().equals("Náměstí Míru"),"Upper break must preserve name in dropped item");
+            var rePlace=((BlockItem)block.asItem()).place(new DirectionalPlaceContext(h.getLevel(),h.absolutePos(pos),Direction.NORTH,configured,Direction.UP));
+            h.assertTrue(rePlace.consumesAction(),"Configured dropped item must place again");
+            h.assertTrue(((TransportBoardEntity)h.getLevel().getBlockEntity(head)).lines().getFirst().equals("Náměstí Míru"),"Replaced marker must keep text");
             h.succeed();
         });
     }
@@ -86,6 +102,24 @@ public class TransportGameTests {
             server.getCommands().performPrefixedCommand(player.createCommandSourceStack(),
                 "transport clear "+head.getX()+" "+head.getY()+" "+head.getZ()+" 1");
             h.assertTrue(board.lines().getFirst().isEmpty(),"Clear must remove selected line");
+            // Same server implementation used by GUI: copy, compatibility, conflict and permissions.
+            var opened=DecorationNetworking.begin(player,head);
+            var draft=new DecorationConfig(java.util.List.of("Test BETA","135","",""),2,3);
+            var copied=DecorationNetworking.apply(player,new DecorationPackets.Edit(opened.pos(),opened.token(),1,draft));
+            h.assertTrue(copied.status()==4,"Editor must copy draft on server");
+            var pasted=DecorationNetworking.apply(player,new DecorationPackets.Edit(opened.pos(),opened.token(),2,opened.config()));
+            h.assertTrue(pasted.status()==3&&pasted.config().equals(draft),"Compatible paste must return complete configuration");
+            var applied=DecorationNetworking.apply(player,new DecorationPackets.Edit(opened.pos(),opened.token(),0,draft));
+            h.assertTrue(applied.status()==0,"Editor must apply full column configuration");
+            h.assertTrue(block.configuration(h.getLevel(),h.absolutePos(pos)).equals(draft),"Color, facing and name must apply atomically");
+            h.assertTrue(DecorationNetworking.apply(player,new DecorationPackets.Edit(opened.pos(),opened.token(),0,draft)).status()==2,"Saved token must not replay");
+            opened=DecorationNetworking.begin(player,head);board.setLine(0,"Concurrent edit");
+            h.assertTrue(DecorationNetworking.apply(player,new DecorationPackets.Edit(opened.pos(),opened.token(),0,draft)).status()==1,"Concurrent edit must not be overwritten");
+            var bench=CityDecoration.BLOCKS.get("park_bench");var benchPos=new BlockPos(4,1,2);place(h,bench,benchPos);
+            var incompatible=DecorationNetworking.begin(player,h.absolutePos(benchPos));
+            h.assertTrue(DecorationNetworking.apply(player,new DecorationPackets.Edit(incompatible.pos(),incompatible.token(),2,draft)).status()==5,"Board clipboard must not paste into furniture");
+            player.setGameMode(GameType.ADVENTURE);
+            h.assertTrue(DecorationNetworking.begin(player,head)==null,"Adventure mode must not open editor");
             h.succeed();
         } finally { server.getPlayerList().remove(player); }
     }

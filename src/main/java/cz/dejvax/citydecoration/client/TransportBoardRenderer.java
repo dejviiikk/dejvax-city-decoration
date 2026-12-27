@@ -18,17 +18,19 @@ import java.util.List;
 public final class TransportBoardRenderer implements BlockEntityRenderer<TransportBoardEntity, TransportBoardRenderer.State> {
     private final Font font;
     public static final class State extends BlockEntityRenderState {
-        List<String> lines = List.of(); Direction facing = Direction.NORTH; boolean electronic;
+        List<String> lines = List.of(); Direction facing = Direction.NORTH; boolean electronic,head;
     }
     public TransportBoardRenderer(BlockEntityRendererProvider.Context context) { font = context.font(); }
     @Override public State createRenderState() { return new State(); }
     @Override public void extractRenderState(TransportBoardEntity board, State state, float partial, Vec3 camera, ModelFeatureRenderer.CrumblingOverlay overlay) {
         BlockEntityRenderer.super.extractRenderState(board, state, partial, camera, overlay);
         state.lines = board.lines();
+        state.head=board.getBlockState().getValue(FurnitureBlock.SEGMENT)==((FurnitureBlock)board.getBlockState().getBlock()).height()-1;
         state.facing = board.getBlockState().getValue(FurnitureBlock.FACING);
         state.electronic = BuiltInRegistries.BLOCK.getKey(board.getBlockState().getBlock()).getPath().equals("departure_display");
     }
     @Override public void submit(State state, PoseStack pose, SubmitNodeCollector collector, CameraRenderState camera) {
+        if(!state.head)return;
         int angle = switch (state.facing) { case EAST -> 90; case SOUTH -> 180; case WEST -> 270; default -> 0; };
         pose.pushPose();
         pose.translate(.5, .47, .5);
