@@ -13,5 +13,20 @@
   "block.dejvax_city_decoration.bicycle_rack": "Bicycle rack",
   "block.dejvax_city_decoration.electrical_cabinet": "Electrical cabinet",
   "block.dejvax_city_decoration.bus_shelter": "Bus shelter module",
-  "block.dejvax_city_decoration.mailbox": "Mailbox"
+  "block.dejvax_city_decoration.mailbox": "Mailbox",
+  "block.dejvax_city_decoration.czech_bus_stop": "Czech bus stop marker",
+  "block.dejvax_city_decoration.modern_bus_stop": "Modern bus stop marker",
+  "block.dejvax_city_decoration.modern_bus_shelter": "Modern bus shelter",
+  "block.dejvax_city_decoration.legacy_bus_shelter": "Legacy bus shelter",
+  "block.dejvax_city_decoration.stop_bench": "Bus stop bench",
+  "block.dejvax_city_decoration.timetable_board": "Timetable board",
+  "block.dejvax_city_decoration.departure_display": "Electronic departure display",
+  "block.dejvax_city_decoration.terminal_canopy": "Terminal canopy module",
+  "block.dejvax_city_decoration.terminal_bay_sign": "Terminal bay sign",
+  "block.dejvax_city_decoration.tram_road_track": "Tram rail strip in road",
+  "block.dejvax_city_decoration.catenary_pole": "Overhead line pole",
+  "block.dejvax_city_decoration.overhead_wire": "Overhead wire straight segment",
+  "block.dejvax_city_decoration.platform_paving": "Platform paving",
+  "block.dejvax_city_decoration.platform_edge": "Platform edge with tactile strip",
+  "block.dejvax_city_decoration.tram_information_board": "Tram information board"
 }

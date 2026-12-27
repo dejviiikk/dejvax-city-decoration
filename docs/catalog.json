@@ -97,7 +97,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "concrete_bench": {
     "cs": "Betonová lavička",
@@ -197,7 +199,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "litter_bin": {
     "cs": "Odpadkový koš",
@@ -258,7 +262,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "recycling_bin": {
     "cs": "Koš na tříděný odpad",
@@ -319,7 +325,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "railing": {
     "cs": "Městské zábradlí",
@@ -406,7 +414,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "street_lamp": {
     "cs": "Klasická pouliční lampa",
@@ -562,7 +572,9 @@
         }
       ]
     ],
-    "lamp": true
+    "lamp": true,
+    "suspended": false,
+    "board": false
   },
   "modern_street_lamp": {
     "cs": "Moderní pouliční lampa",
@@ -666,7 +678,9 @@
         }
       ]
     ],
-    "lamp": true
+    "lamp": true,
+    "suspended": false,
+    "board": false
   },
   "manhole": {
     "cs": "Kanalizační poklop",
@@ -688,7 +702,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "roadside_post": {
     "cs": "Silniční patník",
@@ -736,7 +752,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "bollard": {
     "cs": "Ochranný sloupek",
@@ -784,7 +802,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "planter": {
     "cs": "Městský květináč",
@@ -845,7 +865,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "bicycle_rack": {
     "cs": "Stojan na kola",
@@ -893,7 +915,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "electrical_cabinet": {
     "cs": "Elektrická rozvodná skříň",
@@ -982,7 +1006,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "bus_shelter": {
     "cs": "Autobusový přístřešek – modul",
@@ -1112,7 +1138,9 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
   },
   "mailbox": {
     "cs": "Poštovní schránka",
@@ -1173,6 +1201,1176 @@
         }
       ]
     ],
-    "lamp": false
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "czech_bus_stop": {
+    "cs": "Český autobusový označník",
+    "en": "Czech bus stop marker",
+    "parts": [
+      [
+        {
+          "from": [
+            6,
+            0,
+            6
+          ],
+          "to": [
+            10,
+            2,
+            10
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            7,
+            2,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            1,
+            0,
+            6
+          ],
+          "to": [
+            15,
+            16,
+            9
+          ],
+          "material": "red"
+        },
+        {
+          "from": [
+            2,
+            1,
+            5.8
+          ],
+          "to": [
+            14,
+            13,
+            6
+          ],
+          "material": "white"
+        },
+        {
+          "from": [
+            5,
+            13,
+            5.7
+          ],
+          "to": [
+            11,
+            16,
+            6
+          ],
+          "material": "bus_icon"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": true,
+    "suspended": false
+  },
+  "modern_bus_stop": {
+    "cs": "Moderní autobusový označník",
+    "en": "Modern bus stop marker",
+    "parts": [
+      [
+        {
+          "from": [
+            6,
+            0,
+            6
+          ],
+          "to": [
+            10,
+            2,
+            10
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            7,
+            2,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            1,
+            0,
+            6
+          ],
+          "to": [
+            15,
+            16,
+            9
+          ],
+          "material": "blue"
+        },
+        {
+          "from": [
+            2,
+            1,
+            5.8
+          ],
+          "to": [
+            14,
+            13,
+            6
+          ],
+          "material": "white"
+        },
+        {
+          "from": [
+            5,
+            13,
+            5.7
+          ],
+          "to": [
+            11,
+            16,
+            6
+          ],
+          "material": "bus_icon"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": true,
+    "suspended": false
+  },
+  "modern_bus_shelter": {
+    "cs": "Moderní zastávkový přístřešek",
+    "en": "Modern bus shelter",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            7,
+            8
+          ],
+          "to": [
+            16,
+            9,
+            13
+          ],
+          "material": "wood"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            1,
+            14
+          ],
+          "to": [
+            14,
+            8,
+            15
+          ],
+          "material": "roof"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            6,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            6,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            6,
+            0
+          ],
+          "to": [
+            16,
+            8,
+            16
+          ],
+          "material": "roof"
+        },
+        {
+          "from": [
+            0,
+            8,
+            0
+          ],
+          "to": [
+            16,
+            9,
+            2
+          ],
+          "material": "rail"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": false,
+    "suspended": false
+  },
+  "legacy_bus_shelter": {
+    "cs": "Starší zastávkový přístřešek",
+    "en": "Legacy bus shelter",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "red"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "red"
+        },
+        {
+          "from": [
+            0,
+            7,
+            8
+          ],
+          "to": [
+            16,
+            9,
+            13
+          ],
+          "material": "wood"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "red"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "red"
+        },
+        {
+          "from": [
+            2,
+            1,
+            14
+          ],
+          "to": [
+            14,
+            8,
+            15
+          ],
+          "material": "concrete"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            6,
+            15
+          ],
+          "material": "red"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            6,
+            15
+          ],
+          "material": "red"
+        },
+        {
+          "from": [
+            0,
+            6,
+            0
+          ],
+          "to": [
+            16,
+            10,
+            16
+          ],
+          "material": "concrete"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": false,
+    "suspended": false
+  },
+  "stop_bench": {
+    "cs": "Zastávková lavice",
+    "en": "Bus stop bench",
+    "parts": [
+      [
+        {
+          "from": [
+            2,
+            0,
+            5
+          ],
+          "to": [
+            4,
+            7,
+            12
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            12,
+            0,
+            5
+          ],
+          "to": [
+            14,
+            7,
+            12
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            7,
+            4
+          ],
+          "to": [
+            16,
+            9,
+            13
+          ],
+          "material": "blue"
+        },
+        {
+          "from": [
+            0,
+            11,
+            12
+          ],
+          "to": [
+            16,
+            14,
+            14
+          ],
+          "material": "blue"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": false,
+    "suspended": false
+  },
+  "timetable_board": {
+    "cs": "Tabule jízdních řádů",
+    "en": "Timetable board",
+    "parts": [
+      [
+        {
+          "from": [
+            6,
+            0,
+            6
+          ],
+          "to": [
+            10,
+            2,
+            10
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            7,
+            2,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            1,
+            0,
+            6
+          ],
+          "to": [
+            15,
+            16,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            1,
+            5.8
+          ],
+          "to": [
+            14,
+            13,
+            6
+          ],
+          "material": "timetable"
+        },
+        {
+          "from": [
+            2,
+            13,
+            5.7
+          ],
+          "to": [
+            14,
+            15,
+            6
+          ],
+          "material": "red"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": true,
+    "suspended": false
+  },
+  "departure_display": {
+    "cs": "Elektronický odjezdový panel",
+    "en": "Electronic departure display",
+    "parts": [
+      [
+        {
+          "from": [
+            6,
+            0,
+            6
+          ],
+          "to": [
+            10,
+            2,
+            10
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            7,
+            2,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            1,
+            0,
+            6
+          ],
+          "to": [
+            15,
+            16,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            1,
+            5.8
+          ],
+          "to": [
+            14,
+            13,
+            6
+          ],
+          "material": "dark"
+        },
+        {
+          "from": [
+            2,
+            13,
+            5.7
+          ],
+          "to": [
+            14,
+            15,
+            6
+          ],
+          "material": "red"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": true,
+    "suspended": false
+  },
+  "terminal_canopy": {
+    "cs": "Terminálové zastřešení – modul",
+    "en": "Terminal canopy module",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            6,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            6,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            6,
+            0
+          ],
+          "to": [
+            16,
+            8,
+            16
+          ],
+          "material": "roof"
+        },
+        {
+          "from": [
+            0,
+            8,
+            0
+          ],
+          "to": [
+            16,
+            9,
+            2
+          ],
+          "material": "rail"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": false,
+    "suspended": false
+  },
+  "terminal_bay_sign": {
+    "cs": "Označení terminálového stanoviště",
+    "en": "Terminal bay sign",
+    "parts": [
+      [
+        {
+          "from": [
+            6,
+            0,
+            6
+          ],
+          "to": [
+            10,
+            2,
+            10
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            7,
+            2,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            1,
+            0,
+            6
+          ],
+          "to": [
+            15,
+            16,
+            9
+          ],
+          "material": "blue"
+        },
+        {
+          "from": [
+            2,
+            1,
+            5.8
+          ],
+          "to": [
+            14,
+            13,
+            6
+          ],
+          "material": "white"
+        },
+        {
+          "from": [
+            2,
+            13,
+            5.7
+          ],
+          "to": [
+            14,
+            15,
+            6
+          ],
+          "material": "red"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": true,
+    "suspended": false
+  },
+  "tram_road_track": {
+    "cs": "Tramvajový kolejnicový pás v silnici",
+    "en": "Tram rail strip in road",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            16,
+            15.5,
+            16
+          ],
+          "material": "asphalt"
+        },
+        {
+          "from": [
+            3.88,
+            15.5,
+            0
+          ],
+          "to": [
+            5.16,
+            16,
+            16
+          ],
+          "material": "rail"
+        },
+        {
+          "from": [
+            5.16,
+            15.5,
+            0
+          ],
+          "to": [
+            5.8,
+            15.7,
+            16
+          ],
+          "material": "dark"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": false,
+    "suspended": false
+  },
+  "catenary_pole": {
+    "cs": "Sloup trolejového vedení",
+    "en": "Overhead line pole",
+    "parts": [
+      [
+        {
+          "from": [
+            6,
+            0,
+            6
+          ],
+          "to": [
+            10,
+            2,
+            10
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            7,
+            2,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            12,
+            7
+          ],
+          "to": [
+            16,
+            13,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            13,
+            7
+          ],
+          "to": [
+            4,
+            15,
+            9
+          ],
+          "material": "white"
+        },
+        {
+          "from": [
+            12,
+            13,
+            7
+          ],
+          "to": [
+            14,
+            15,
+            9
+          ],
+          "material": "white"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": false,
+    "suspended": false
+  },
+  "overhead_wire": {
+    "cs": "Trolejové vedení – rovný díl",
+    "en": "Overhead wire straight segment",
+    "parts": [
+      [
+        {
+          "from": [
+            7.5,
+            14,
+            0
+          ],
+          "to": [
+            8.5,
+            14.5,
+            16
+          ],
+          "material": "metal"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": false,
+    "suspended": true
+  },
+  "platform_paving": {
+    "cs": "Nástupištní dlažba",
+    "en": "Platform paving",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            16,
+            8,
+            16
+          ],
+          "material": "concrete"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": false,
+    "suspended": false
+  },
+  "platform_edge": {
+    "cs": "Nástupištní hrana s varovným pásem",
+    "en": "Platform edge with tactile strip",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            16,
+            7.8,
+            16
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            0,
+            7.8,
+            0
+          ],
+          "to": [
+            16,
+            8,
+            4
+          ],
+          "material": "tactile"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": false,
+    "suspended": false
+  },
+  "tram_information_board": {
+    "cs": "Tramvajová informační tabule",
+    "en": "Tram information board",
+    "parts": [
+      [
+        {
+          "from": [
+            6,
+            0,
+            6
+          ],
+          "to": [
+            10,
+            2,
+            10
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            7,
+            2,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            1,
+            0,
+            6
+          ],
+          "to": [
+            15,
+            16,
+            9
+          ],
+          "material": "red"
+        },
+        {
+          "from": [
+            2,
+            1,
+            5.8
+          ],
+          "to": [
+            14,
+            13,
+            6
+          ],
+          "material": "white"
+        },
+        {
+          "from": [
+            2,
+            13,
+            5.7
+          ],
+          "to": [
+            14,
+            15,
+            6
+          ],
+          "material": "red"
+        }
+      ]
+    ],
+    "lamp": false,
+    "board": true,
+    "suspended": false
   }
 }

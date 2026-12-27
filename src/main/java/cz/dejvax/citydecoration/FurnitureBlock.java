@@ -14,7 +14,7 @@ import net.minecraft.world.level.block.state.properties.*;
 import net.minecraft.world.phys.shapes.*;
 
 /** Vertical parts occupy real cells. All geometry is in metres / 16 model units. */
-public final class FurnitureBlock extends Block {
+public class FurnitureBlock extends Block {
     public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final IntegerProperty SEGMENT = IntegerProperty.create("segment", 0, 2);
     private final FurnitureGeometry.ObjectShape geometry;
@@ -39,11 +39,16 @@ public final class FurnitureBlock extends Block {
     }
 
     public int height() { return geometry.height(); }
+    public boolean suspended() { return geometry.suspended(); }
+    public boolean isBoard() { return geometry.board(); }
     private static int turn(Direction facing) {
         return switch (facing) { case EAST -> 1; case SOUTH -> 2; case WEST -> 3; default -> 0; };
     }
     @Override protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         return shapes[state.getValue(SEGMENT)][turn(state.getValue(FACING))];
+    }
+    @Override protected VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+        return suspended() ? Shapes.empty() : getShape(state, level, pos, context);
     }
     @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         builder.add(FACING, SEGMENT);
@@ -57,7 +62,7 @@ public final class FurnitureBlock extends Block {
     @Override public BlockState getStateForPlacement(BlockPlaceContext context) {
         var level = context.getLevel();
         var pos = context.getClickedPos();
-        if (pos.getY() + height() > level.getMaxY() + 1 || !canSupportCenter(level, pos.below(), Direction.UP)) return null;
+        if (pos.getY() + height() > level.getMaxY() + 1 || (!suspended() && !canSupportCenter(level, pos.below(), Direction.UP))) return null;
         for (int i = 0; i < height(); i++) {
             var target = pos.above(i);
             if (!level.getWorldBorder().isWithinBounds(target)) return null;
@@ -74,7 +79,7 @@ public final class FurnitureBlock extends Block {
     }
     @Override protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
         int segment = state.getValue(SEGMENT);
-        if (segment == 0) return canSupportCenter(level, pos.below(), Direction.UP);
+        if (segment == 0) return suspended() || canSupportCenter(level, pos.below(), Direction.UP);
         var below = level.getBlockState(pos.below());
         return segment < height() && below.is(this) && below.getValue(SEGMENT) == segment - 1
             && below.getValue(FACING) == state.getValue(FACING);
@@ -83,7 +88,7 @@ public final class FurnitureBlock extends Block {
         int segment = state.getValue(SEGMENT);
         if (segment >= height()) return false;
         var base = pos.below(segment);
-        if (!canSupportCenter(level, base.below(), Direction.UP)) return false;
+        if (!suspended() && !canSupportCenter(level, base.below(), Direction.UP)) return false;
         for (int i = 0; i < height(); i++) {
             var other = level.getBlockState(base.above(i));
             if (!other.is(this) || other.getValue(SEGMENT) != i || other.getValue(FACING) != state.getValue(FACING)) return false;
