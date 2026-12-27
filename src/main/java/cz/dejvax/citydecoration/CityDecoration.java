@@ -1,7 +1,9 @@
 package cz.dejvax.citydecoration;
 
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.minecraft.core.component.DataComponentType;
+import net.minecraft.network.chat.Component;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.core.Registry;
@@ -17,9 +19,14 @@ public final class CityDecoration implements ModInitializer {
     public static final String ID = "dejvax_city_decoration";
     public static final Map<String, FurnitureBlock> BLOCKS = new LinkedHashMap<>();
     public static BlockEntityType<TransportBoardEntity> BOARD_ENTITY;
+    public static DataComponentType<DecorationConfig> CONFIG;
+    public static Item EDITOR;
+    public static CreativeModeTab TAB;
     public static Identifier id(String path) { return Identifier.fromNamespaceAndPath(ID, path); }
 
     @Override public void onInitialize() {
+        CONFIG = Registry.register(BuiltInRegistries.DATA_COMPONENT_TYPE,id("decoration_config"),
+            DataComponentType.<DecorationConfig>builder().persistent(DecorationConfig.CODEC).networkSynchronized(DecorationConfig.STREAM).build());
         for (var entry : FurnitureGeometry.OBJECTS.entrySet()) {
             var name = entry.getKey();
             var geometry = entry.getValue();
@@ -40,7 +47,12 @@ public final class CityDecoration implements ModInitializer {
         BOARD_ENTITY = Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, id("transport_board"),
             new BlockEntityType<>(TransportBoardEntity::new, boardBlocks));
         CommandRegistrationCallback.EVENT.register((dispatcher, context, selection) -> TransportEditor.register(dispatcher));
-        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
-            .register(entries -> BLOCKS.values().forEach(entries::accept));
+        EDITOR = Registry.register(BuiltInRegistries.ITEM,id("decoration_editor"),new DecorationTool(
+            new Item.Properties().setId(ResourceKey.create(Registries.ITEM,id("decoration_editor"))).stacksTo(1)));
+        TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,id("decorations"),FabricCreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.dejvax_city_decoration"))
+            .icon(() -> EDITOR.getDefaultInstance())
+            .displayItems((parameters,output)->DecorationInventory.items().forEach(output::accept)).build());
+        DecorationNetworking.initialize();
     }
 }

@@ -1,51 +1,195 @@
 {
   "variants": {
-    "facing=north,segment=0": {
+    "facing=north,segment=0,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 0
     },
-    "facing=east,segment=0": {
+    "facing=east,segment=0,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 90
     },
-    "facing=south,segment=0": {
+    "facing=south,segment=0,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 180
     },
-    "facing=west,segment=0": {
+    "facing=west,segment=0,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 270
     },
-    "facing=north,segment=1": {
+    "facing=north,segment=1,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 0
     },
-    "facing=east,segment=1": {
+    "facing=east,segment=1,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 90
     },
-    "facing=south,segment=1": {
+    "facing=south,segment=1,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 180
     },
-    "facing=west,segment=1": {
+    "facing=west,segment=1,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 270
     },
-    "facing=north,segment=2": {
+    "facing=north,segment=2,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 0
     },
-    "facing=east,segment=2": {
+    "facing=east,segment=2,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 90
     },
-    "facing=south,segment=2": {
+    "facing=south,segment=2,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
       "y": 180
     },
-    "facing=west,segment=2": {
+    "facing=west,segment=2,variant=0": {
       "model": "dejvax_city_decoration:block/litter_bin_0",
+      "y": 270
+    },
+    "facing=north,segment=0,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 0
+    },
+    "facing=east,segment=0,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 90
+    },
+    "facing=south,segment=0,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 180
+    },
+    "facing=west,segment=0,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 270
+    },
+    "facing=north,segment=1,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 0
+    },
+    "facing=east,segment=1,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 90
+    },
+    "facing=south,segment=1,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 180
+    },
+    "facing=west,segment=1,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 270
+    },
+    "facing=north,segment=2,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 0
+    },
+    "facing=east,segment=2,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 90
+    },
+    "facing=south,segment=2,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 180
+    },
+    "facing=west,segment=2,variant=1": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v1",
+      "y": 270
+    },
+    "facing=north,segment=0,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 0
+    },
+    "facing=east,segment=0,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 90
+    },
+    "facing=south,segment=0,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 180
+    },
+    "facing=west,segment=0,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 270
+    },
+    "facing=north,segment=1,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 0
+    },
+    "facing=east,segment=1,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 90
+    },
+    "facing=south,segment=1,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 180
+    },
+    "facing=west,segment=1,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 270
+    },
+    "facing=north,segment=2,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 0
+    },
+    "facing=east,segment=2,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 90
+    },
+    "facing=south,segment=2,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 180
+    },
+    "facing=west,segment=2,variant=2": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v2",
+      "y": 270
+    },
+    "facing=north,segment=0,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 0
+    },
+    "facing=east,segment=0,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 90
+    },
+    "facing=south,segment=0,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 180
+    },
+    "facing=west,segment=0,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 270
+    },
+    "facing=north,segment=1,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 0
+    },
+    "facing=east,segment=1,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 90
+    },
+    "facing=south,segment=1,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 180
+    },
+    "facing=west,segment=1,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 270
+    },
+    "facing=north,segment=2,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 0
+    },
+    "facing=east,segment=2,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 90
+    },
+    "facing=south,segment=2,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
+      "y": 180
+    },
+    "facing=west,segment=2,variant=3": {
+      "model": "dejvax_city_decoration:block/litter_bin_0_v3",
       "y": 270
     }
   }

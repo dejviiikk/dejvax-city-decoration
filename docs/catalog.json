@@ -2372,5 +2372,1000 @@
     "lamp": false,
     "board": true,
     "suspended": false
+  },
+  "glass_bus_shelter": {
+    "cs": "Prosklený autobusový přístřešek",
+    "en": "Glazed bus shelter",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            1,
+            7,
+            9
+          ],
+          "to": [
+            15,
+            9,
+            13
+          ],
+          "material": "wood"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            0,
+            14
+          ],
+          "to": [
+            14,
+            16,
+            15
+          ],
+          "material": "glass"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            6,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            6,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            6,
+            0
+          ],
+          "to": [
+            16,
+            8,
+            16
+          ],
+          "material": "roof"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "park_bench": {
+    "cs": "Parková lavička",
+    "en": "Park bench",
+    "parts": [
+      [
+        {
+          "from": [
+            1,
+            7,
+            4
+          ],
+          "to": [
+            15,
+            9,
+            6
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            7,
+            7
+          ],
+          "to": [
+            15,
+            9,
+            9
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            7,
+            10
+          ],
+          "to": [
+            15,
+            9,
+            12
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            10,
+            12
+          ],
+          "to": [
+            15,
+            12,
+            14
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            13,
+            12
+          ],
+          "to": [
+            15,
+            15,
+            14
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            2,
+            0,
+            4
+          ],
+          "to": [
+            4,
+            7,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            12,
+            0,
+            4
+          ],
+          "to": [
+            14,
+            7,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            9,
+            4
+          ],
+          "to": [
+            1,
+            12,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            15,
+            9,
+            4
+          ],
+          "to": [
+            16,
+            12,
+            13
+          ],
+          "material": "metal"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "steel_litter_bin": {
+    "cs": "Ocelový odpadkový koš",
+    "en": "Steel litter bin",
+    "parts": [
+      [
+        {
+          "from": [
+            3,
+            0,
+            3
+          ],
+          "to": [
+            13,
+            2,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            4,
+            2,
+            4
+          ],
+          "to": [
+            12,
+            13,
+            12
+          ],
+          "material": "cabinet"
+        },
+        {
+          "from": [
+            3,
+            13,
+            3
+          ],
+          "to": [
+            13,
+            15,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            5,
+            12,
+            3.8
+          ],
+          "to": [
+            11,
+            14,
+            4
+          ],
+          "material": "dark"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "double_bicycle_rack": {
+    "cs": "Dvojitý stojan na kola",
+    "en": "Double bicycle rack",
+    "parts": [
+      [
+        {
+          "from": [
+            2,
+            0,
+            4
+          ],
+          "to": [
+            3,
+            13,
+            5
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            13,
+            0,
+            4
+          ],
+          "to": [
+            14,
+            13,
+            5
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            0,
+            11
+          ],
+          "to": [
+            3,
+            13,
+            12
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            13,
+            0,
+            11
+          ],
+          "to": [
+            14,
+            13,
+            12
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            13,
+            4
+          ],
+          "to": [
+            14,
+            14,
+            5
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            13,
+            11
+          ],
+          "to": [
+            14,
+            14,
+            12
+          ],
+          "material": "metal"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "protective_railing": {
+    "cs": "Ochranné zábradlí",
+    "en": "Protective railing",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            7
+          ],
+          "to": [
+            2,
+            16,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            7
+          ],
+          "to": [
+            16,
+            16,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            13,
+            7
+          ],
+          "to": [
+            16,
+            15,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            6,
+            7
+          ],
+          "to": [
+            16,
+            8,
+            9
+          ],
+          "material": "metal"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "reflective_bollard": {
+    "cs": "Reflexní silniční sloupek",
+    "en": "Reflective roadside bollard",
+    "parts": [
+      [
+        {
+          "from": [
+            5,
+            0,
+            5
+          ],
+          "to": [
+            11,
+            2,
+            11
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            6,
+            2,
+            6
+          ],
+          "to": [
+            10,
+            16,
+            10
+          ],
+          "material": "red"
+        },
+        {
+          "from": [
+            5.9,
+            11,
+            5.9
+          ],
+          "to": [
+            10.1,
+            14,
+            10.1
+          ],
+          "material": "white"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "parking_meter": {
+    "cs": "Parkovací automat",
+    "en": "Parking meter",
+    "parts": [
+      [
+        {
+          "from": [
+            4,
+            0,
+            4
+          ],
+          "to": [
+            12,
+            3,
+            12
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            6,
+            3,
+            6
+          ],
+          "to": [
+            10,
+            16,
+            10
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            3,
+            0,
+            4
+          ],
+          "to": [
+            13,
+            13,
+            12
+          ],
+          "material": "cabinet"
+        },
+        {
+          "from": [
+            4,
+            6,
+            3.8
+          ],
+          "to": [
+            12,
+            11,
+            4
+          ],
+          "material": "screen"
+        },
+        {
+          "from": [
+            9,
+            3,
+            3.8
+          ],
+          "to": [
+            11,
+            5,
+            4
+          ],
+          "material": "dark"
+        },
+        {
+          "from": [
+            2,
+            13,
+            3
+          ],
+          "to": [
+            14,
+            15,
+            13
+          ],
+          "material": "blue"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "barrier_base": {
+    "cs": "Závorový stojan",
+    "en": "Barrier pedestal",
+    "parts": [
+      [
+        {
+          "from": [
+            3,
+            0,
+            4
+          ],
+          "to": [
+            13,
+            14,
+            12
+          ],
+          "material": "cabinet"
+        },
+        {
+          "from": [
+            4,
+            14,
+            5
+          ],
+          "to": [
+            12,
+            16,
+            11
+          ],
+          "material": "red"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "barrier_arm": {
+    "cs": "Rameno závory – modul",
+    "en": "Barrier arm module",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            12,
+            7
+          ],
+          "to": [
+            16,
+            15,
+            9
+          ],
+          "material": "barrier"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": true,
+    "board": false
+  },
+  "trolley_shelter": {
+    "cs": "Přístřešek pro nákupní vozíky",
+    "en": "Shopping trolley shelter",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            0,
+            14
+          ],
+          "to": [
+            14,
+            16,
+            15
+          ],
+          "material": "glass"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            6,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            6,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            6,
+            0
+          ],
+          "to": [
+            16,
+            8,
+            16
+          ],
+          "material": "roof"
+        }
+      ]
+    ],
+    "lamp": false,
+    "suspended": false,
+    "board": false
+  },
+  "led_street_lamp": {
+    "cs": "LED pouliční osvětlení",
+    "en": "LED street light",
+    "parts": [
+      [
+        {
+          "from": [
+            5,
+            0,
+            5
+          ],
+          "to": [
+            11,
+            2,
+            11
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            7,
+            2,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            13,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            3,
+            12,
+            1
+          ],
+          "to": [
+            13,
+            14,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            4,
+            11,
+            2
+          ],
+          "to": [
+            12,
+            12,
+            8
+          ],
+          "material": "light"
+        }
+      ]
+    ],
+    "lamp": true,
+    "suspended": false,
+    "board": false
+  },
+  "twin_street_lamp": {
+    "cs": "Dvojité pouliční osvětlení",
+    "en": "Twin street light",
+    "parts": [
+      [
+        {
+          "from": [
+            5,
+            0,
+            5
+          ],
+          "to": [
+            11,
+            2,
+            11
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            7,
+            2,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            14,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            1,
+            12,
+            6
+          ],
+          "to": [
+            15,
+            14,
+            10
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            1,
+            10,
+            5
+          ],
+          "to": [
+            5,
+            12,
+            11
+          ],
+          "material": "light"
+        },
+        {
+          "from": [
+            11,
+            10,
+            5
+          ],
+          "to": [
+            15,
+            12,
+            11
+          ],
+          "material": "light"
+        }
+      ]
+    ],
+    "lamp": true,
+    "suspended": false,
+    "board": false
   }
 }

@@ -22,6 +22,9 @@
     "bus_icon": "dejvax_city_decoration:block/bus_icon",
     "tactile": "dejvax_city_decoration:block/tactile",
     "timetable": "dejvax_city_decoration:block/timetable",
+    "glass": "dejvax_city_decoration:block/glass",
+    "screen": "dejvax_city_decoration:block/screen",
+    "barrier": "dejvax_city_decoration:block/barrier",
     "particle": "dejvax_city_decoration:block/metal"
   },
   "elements": [

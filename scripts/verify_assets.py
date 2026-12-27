@@ -6,16 +6,19 @@ import zipfile
 from generate_assets import catalog, ROOT, RES, ASSETS, DATA, NS
 
 objects = catalog()
-assert len(objects) == 30
+assert len(objects) == 42
 # Baseline taken from v0.1.0-alpha: preserve registry ids, model geometry and lamp flags.
 legacy_ids = 'wooden_bench concrete_bench litter_bin recycling_bin railing street_lamp modern_street_lamp manhole roadside_post bollard planter bicycle_rack electrical_cabinet bus_shelter mailbox'.split()
 legacy = {name: {key: objects[name][key] for key in ('parts','lamp')} for name in legacy_ids}
 assert hashlib.sha256(json.dumps(legacy, sort_keys=True, separators=(',',':')).encode()).hexdigest() == 'a1eff8112959ef4f62e5e0c523155bea6dfc4a228e9f485c55fd942c1042fe8b'
+previous_ids=legacy_ids+'czech_bus_stop modern_bus_stop modern_bus_shelter legacy_bus_shelter stop_bench timetable_board departure_display terminal_canopy terminal_bay_sign tram_road_track catenary_pole overhead_wire platform_paving platform_edge tram_information_board'.split()
+previous={name:{key:objects[name][key] for key in ('parts','lamp','board','suspended')} for name in previous_ids}
+assert hashlib.sha256(json.dumps(previous,sort_keys=True,separators=(',',':')).encode()).hexdigest()=='c4e61dd5e027b92471401dc8a232e1df4286c738133004d146e30285a70d0fe9'
 for path in RES.rglob('*.json'):
     json.loads(path.read_text(encoding='utf-8'))
 for name, obj in objects.items():
     variants = json.loads((ASSETS/'blockstates'/f'{name}.json').read_text())['variants']
-    assert len(variants) == 12
+    assert len(variants) == 48
     for variant in variants.values():
         assert (ASSETS/'models'/f'{variant["model"].split(":")[1]}.json').is_file()
     for part in obj['parts']:
@@ -48,4 +51,4 @@ with zipfile.ZipFile(distribution[0]) as jar:
     assert not any('GameTests' in path or 'ModelFormatTest' in path for path in names)
     assert f'cz/dejvax/citydecoration/client/CityDecorationClient.class' in names
     assert 'client' in metadata['entrypoints']
-print(f'PASS: 30 objects; JSON, models, textures, bounds, translations, drops, recipes and distribution JAR: {distribution[0].name}')
+print(f'PASS: 42 objects + editor; JSON, models, textures, bounds, translations, drops, recipes and distribution JAR: {distribution[0].name}')

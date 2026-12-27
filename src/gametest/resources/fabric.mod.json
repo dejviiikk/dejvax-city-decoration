@@ -4,5 +4,7 @@
   "version": "1.0.0",
   "name": "City Decoration Integration Tests",
   "environment": "*",
-  "entrypoints": {"fabric-gametest": ["cz.dejvax.citydecoration.FurnitureGameTests", "cz.dejvax.citydecoration.TransportGameTests"]}
+  "mixins": [{"config":"citydecoration-test.client.mixins.json","environment":"client"}],
+  "entrypoints": {"fabric-gametest": ["cz.dejvax.citydecoration.FurnitureGameTests", "cz.dejvax.citydecoration.TransportGameTests"],
+    "fabric-client-gametest": ["cz.dejvax.citydecoration.DecorationClientTest"]}
 }

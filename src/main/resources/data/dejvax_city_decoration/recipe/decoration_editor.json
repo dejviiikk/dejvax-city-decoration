@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:iron_ingot",
+    "minecraft:blue_dye"
+  ],
+  "result": {
+    "id": "dejvax_city_decoration:decoration_editor",
+    "count": 1
+  }
+}
