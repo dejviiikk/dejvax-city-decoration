@@ -18,8 +18,8 @@ public class FurnitureGameTests {
         h.assertTrue(result.consumesAction(), "BlockItem must place complete furniture");
     }
 
-    @GameTest public void allFifteenItemsPlaceWithMatchingCollision(GameTestHelper h) {
-        h.assertTrue(CityDecoration.BLOCKS.size() == 15, "15 furniture items required");
+    @GameTest public void allThirtyItemsPlaceWithMatchingCollision(GameTestHelper h) {
+        h.assertTrue(CityDecoration.BLOCKS.size() == 30, "15 original and 15 transport items required");
         int index = 0;
         for (var entry : CityDecoration.BLOCKS.entrySet()) {
             var block = entry.getValue();

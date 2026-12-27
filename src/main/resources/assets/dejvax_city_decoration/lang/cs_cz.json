@@ -13,5 +13,20 @@
   "block.dejvax_city_decoration.bicycle_rack": "Stojan na kola",
   "block.dejvax_city_decoration.electrical_cabinet": "Elektrická rozvodná skříň",
   "block.dejvax_city_decoration.bus_shelter": "Autobusový přístřešek – modul",
-  "block.dejvax_city_decoration.mailbox": "Poštovní schránka"
+  "block.dejvax_city_decoration.mailbox": "Poštovní schránka",
+  "block.dejvax_city_decoration.czech_bus_stop": "Český autobusový označník",
+  "block.dejvax_city_decoration.modern_bus_stop": "Moderní autobusový označník",
+  "block.dejvax_city_decoration.modern_bus_shelter": "Moderní zastávkový přístřešek",
+  "block.dejvax_city_decoration.legacy_bus_shelter": "Starší zastávkový přístřešek",
+  "block.dejvax_city_decoration.stop_bench": "Zastávková lavice",
+  "block.dejvax_city_decoration.timetable_board": "Tabule jízdních řádů",
+  "block.dejvax_city_decoration.departure_display": "Elektronický odjezdový panel",
+  "block.dejvax_city_decoration.terminal_canopy": "Terminálové zastřešení – modul",
+  "block.dejvax_city_decoration.terminal_bay_sign": "Označení terminálového stanoviště",
+  "block.dejvax_city_decoration.tram_road_track": "Tramvajový kolejnicový pás v silnici",
+  "block.dejvax_city_decoration.catenary_pole": "Sloup trolejového vedení",
+  "block.dejvax_city_decoration.overhead_wire": "Trolejové vedení – rovný díl",
+  "block.dejvax_city_decoration.platform_paving": "Nástupištní dlažba",
+  "block.dejvax_city_decoration.platform_edge": "Nástupištní hrana s varovným pásem",
+  "block.dejvax_city_decoration.tram_information_board": "Tramvajová informační tabule"
 }

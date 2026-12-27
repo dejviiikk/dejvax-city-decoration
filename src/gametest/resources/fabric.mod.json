@@ -4,5 +4,5 @@
   "version": "1.0.0",
   "name": "City Decoration Integration Tests",
   "environment": "*",
-  "entrypoints": {"fabric-gametest": ["cz.dejvax.citydecoration.FurnitureGameTests"]}
+  "entrypoints": {"fabric-gametest": ["cz.dejvax.citydecoration.FurnitureGameTests", "cz.dejvax.citydecoration.TransportGameTests"]}
 }

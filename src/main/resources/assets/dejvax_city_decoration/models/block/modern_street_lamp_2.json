@@ -15,6 +15,13 @@
     "cabinet": "dejvax_city_decoration:block/cabinet",
     "warning": "dejvax_city_decoration:block/warning",
     "roof": "dejvax_city_decoration:block/roof",
+    "red": "dejvax_city_decoration:block/red",
+    "asphalt": "dejvax_city_decoration:block/asphalt",
+    "rail": "dejvax_city_decoration:block/rail",
+    "led": "dejvax_city_decoration:block/led",
+    "bus_icon": "dejvax_city_decoration:block/bus_icon",
+    "tactile": "dejvax_city_decoration:block/tactile",
+    "timetable": "dejvax_city_decoration:block/timetable",
     "particle": "dejvax_city_decoration:block/metal"
   },
   "elements": [
