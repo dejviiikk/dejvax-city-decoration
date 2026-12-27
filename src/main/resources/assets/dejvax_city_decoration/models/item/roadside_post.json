@@ -1,0 +1,119 @@
+{
+  "textures": {
+    "metal": "dejvax_city_decoration:block/metal",
+    "wood": "dejvax_city_decoration:block/wood",
+    "concrete": "dejvax_city_decoration:block/concrete",
+    "green": "dejvax_city_decoration:block/green",
+    "blue": "dejvax_city_decoration:block/blue",
+    "dark": "dejvax_city_decoration:block/dark",
+    "light": "dejvax_city_decoration:block/light",
+    "grate": "dejvax_city_decoration:block/grate",
+    "white": "dejvax_city_decoration:block/white",
+    "orange": "dejvax_city_decoration:block/orange",
+    "soil": "dejvax_city_decoration:block/soil",
+    "leaves": "dejvax_city_decoration:block/leaves",
+    "cabinet": "dejvax_city_decoration:block/cabinet",
+    "warning": "dejvax_city_decoration:block/warning",
+    "roof": "dejvax_city_decoration:block/roof",
+    "particle": "dejvax_city_decoration:block/metal"
+  },
+  "elements": [
+    {
+      "from": [
+        6.0,
+        0.0,
+        6.0
+      ],
+      "to": [
+        10.0,
+        16.0,
+        10.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#white"
+        },
+        "down": {
+          "texture": "#white"
+        },
+        "north": {
+          "texture": "#white"
+        },
+        "south": {
+          "texture": "#white"
+        },
+        "east": {
+          "texture": "#white"
+        },
+        "west": {
+          "texture": "#white"
+        }
+      }
+    },
+    {
+      "from": [
+        5.9,
+        11.0,
+        5.9
+      ],
+      "to": [
+        10.1,
+        15.0,
+        10.1
+      ],
+      "faces": {
+        "up": {
+          "texture": "#dark"
+        },
+        "down": {
+          "texture": "#dark"
+        },
+        "north": {
+          "texture": "#dark"
+        },
+        "south": {
+          "texture": "#dark"
+        },
+        "east": {
+          "texture": "#dark"
+        },
+        "west": {
+          "texture": "#dark"
+        }
+      }
+    },
+    {
+      "from": [
+        7.0,
+        12.0,
+        5.8
+      ],
+      "to": [
+        9.0,
+        14.0,
+        6.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#orange"
+        },
+        "down": {
+          "texture": "#orange"
+        },
+        "north": {
+          "texture": "#orange"
+        },
+        "south": {
+          "texture": "#orange"
+        },
+        "east": {
+          "texture": "#orange"
+        },
+        "west": {
+          "texture": "#orange"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

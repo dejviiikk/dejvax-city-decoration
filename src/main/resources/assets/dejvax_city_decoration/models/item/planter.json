@@ -1,0 +1,151 @@
+{
+  "textures": {
+    "metal": "dejvax_city_decoration:block/metal",
+    "wood": "dejvax_city_decoration:block/wood",
+    "concrete": "dejvax_city_decoration:block/concrete",
+    "green": "dejvax_city_decoration:block/green",
+    "blue": "dejvax_city_decoration:block/blue",
+    "dark": "dejvax_city_decoration:block/dark",
+    "light": "dejvax_city_decoration:block/light",
+    "grate": "dejvax_city_decoration:block/grate",
+    "white": "dejvax_city_decoration:block/white",
+    "orange": "dejvax_city_decoration:block/orange",
+    "soil": "dejvax_city_decoration:block/soil",
+    "leaves": "dejvax_city_decoration:block/leaves",
+    "cabinet": "dejvax_city_decoration:block/cabinet",
+    "warning": "dejvax_city_decoration:block/warning",
+    "roof": "dejvax_city_decoration:block/roof",
+    "particle": "dejvax_city_decoration:block/metal"
+  },
+  "elements": [
+    {
+      "from": [
+        2.0,
+        0.0,
+        2.0
+      ],
+      "to": [
+        14.0,
+        9.0,
+        14.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#concrete"
+        },
+        "down": {
+          "texture": "#concrete"
+        },
+        "north": {
+          "texture": "#concrete"
+        },
+        "south": {
+          "texture": "#concrete"
+        },
+        "east": {
+          "texture": "#concrete"
+        },
+        "west": {
+          "texture": "#concrete"
+        }
+      }
+    },
+    {
+      "from": [
+        1.0,
+        9.0,
+        1.0
+      ],
+      "to": [
+        15.0,
+        11.0,
+        15.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#concrete"
+        },
+        "down": {
+          "texture": "#concrete"
+        },
+        "north": {
+          "texture": "#concrete"
+        },
+        "south": {
+          "texture": "#concrete"
+        },
+        "east": {
+          "texture": "#concrete"
+        },
+        "west": {
+          "texture": "#concrete"
+        }
+      }
+    },
+    {
+      "from": [
+        3.0,
+        11.0,
+        3.0
+      ],
+      "to": [
+        13.0,
+        11.5,
+        13.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#soil"
+        },
+        "down": {
+          "texture": "#soil"
+        },
+        "north": {
+          "texture": "#soil"
+        },
+        "south": {
+          "texture": "#soil"
+        },
+        "east": {
+          "texture": "#soil"
+        },
+        "west": {
+          "texture": "#soil"
+        }
+      }
+    },
+    {
+      "from": [
+        4.0,
+        11.5,
+        4.0
+      ],
+      "to": [
+        12.0,
+        15.0,
+        12.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#leaves"
+        },
+        "down": {
+          "texture": "#leaves"
+        },
+        "north": {
+          "texture": "#leaves"
+        },
+        "south": {
+          "texture": "#leaves"
+        },
+        "east": {
+          "texture": "#leaves"
+        },
+        "west": {
+          "texture": "#leaves"
+        }
+      }
+    }
+  ],
+  "parent": "minecraft:block/block"
+}

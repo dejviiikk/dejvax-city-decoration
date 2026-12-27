@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "dejvax_city_decoration:bollard",
+        "state": {
+          "segment": "0"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dejvax_city_decoration:bollard"
+        }
+      ]
+    }
+  ]
+}

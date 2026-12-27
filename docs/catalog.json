@@ -1,0 +1,1178 @@
+{
+  "wooden_bench": {
+    "cs": "Dřevěná lavička",
+    "en": "Wooden bench",
+    "parts": [
+      [
+        {
+          "from": [
+            1,
+            7,
+            4
+          ],
+          "to": [
+            15,
+            9,
+            6
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            7,
+            7
+          ],
+          "to": [
+            15,
+            9,
+            9
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            7,
+            10
+          ],
+          "to": [
+            15,
+            9,
+            12
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            10,
+            12
+          ],
+          "to": [
+            15,
+            12,
+            14
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            13,
+            12
+          ],
+          "to": [
+            15,
+            15,
+            14
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            2,
+            0,
+            4
+          ],
+          "to": [
+            4,
+            7,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            12,
+            0,
+            4
+          ],
+          "to": [
+            14,
+            7,
+            13
+          ],
+          "material": "metal"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "concrete_bench": {
+    "cs": "Betonová lavička",
+    "en": "Concrete bench",
+    "parts": [
+      [
+        {
+          "from": [
+            1,
+            7,
+            4
+          ],
+          "to": [
+            15,
+            9,
+            6
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            7,
+            7
+          ],
+          "to": [
+            15,
+            9,
+            9
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            7,
+            10
+          ],
+          "to": [
+            15,
+            9,
+            12
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            10,
+            12
+          ],
+          "to": [
+            15,
+            12,
+            14
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            1,
+            13,
+            12
+          ],
+          "to": [
+            15,
+            15,
+            14
+          ],
+          "material": "wood"
+        },
+        {
+          "from": [
+            2,
+            0,
+            4
+          ],
+          "to": [
+            4,
+            7,
+            13
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            12,
+            0,
+            4
+          ],
+          "to": [
+            14,
+            7,
+            13
+          ],
+          "material": "concrete"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "litter_bin": {
+    "cs": "Odpadkový koš",
+    "en": "Litter bin",
+    "parts": [
+      [
+        {
+          "from": [
+            3,
+            0,
+            3
+          ],
+          "to": [
+            13,
+            1,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            4,
+            1,
+            4
+          ],
+          "to": [
+            12,
+            12,
+            12
+          ],
+          "material": "green"
+        },
+        {
+          "from": [
+            3,
+            12,
+            3
+          ],
+          "to": [
+            13,
+            14,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            5,
+            10,
+            3.8
+          ],
+          "to": [
+            11,
+            12,
+            4
+          ],
+          "material": "dark"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "recycling_bin": {
+    "cs": "Koš na tříděný odpad",
+    "en": "Recycling bin",
+    "parts": [
+      [
+        {
+          "from": [
+            3,
+            0,
+            3
+          ],
+          "to": [
+            13,
+            1,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            4,
+            1,
+            4
+          ],
+          "to": [
+            12,
+            12,
+            12
+          ],
+          "material": "blue"
+        },
+        {
+          "from": [
+            3,
+            12,
+            3
+          ],
+          "to": [
+            13,
+            14,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            5,
+            10,
+            3.8
+          ],
+          "to": [
+            11,
+            12,
+            4
+          ],
+          "material": "dark"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "railing": {
+    "cs": "Městské zábradlí",
+    "en": "Urban railing",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            7
+          ],
+          "to": [
+            1,
+            16,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            5,
+            0,
+            7
+          ],
+          "to": [
+            6,
+            16,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            10,
+            0,
+            7
+          ],
+          "to": [
+            11,
+            16,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            15,
+            0,
+            7
+          ],
+          "to": [
+            16,
+            16,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            13,
+            6
+          ],
+          "to": [
+            16,
+            15,
+            10
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            3,
+            7
+          ],
+          "to": [
+            16,
+            4,
+            9
+          ],
+          "material": "metal"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "street_lamp": {
+    "cs": "Klasická pouliční lampa",
+    "en": "Classic street lamp",
+    "parts": [
+      [
+        {
+          "from": [
+            5,
+            0,
+            5
+          ],
+          "to": [
+            11,
+            3,
+            11
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            7,
+            3,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            12,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            4,
+            7,
+            4
+          ],
+          "to": [
+            12,
+            13,
+            12
+          ],
+          "material": "light"
+        },
+        {
+          "from": [
+            3,
+            13,
+            3
+          ],
+          "to": [
+            13,
+            15,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            3,
+            6,
+            3
+          ],
+          "to": [
+            13,
+            7,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            3,
+            7,
+            3
+          ],
+          "to": [
+            4,
+            13,
+            4
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            3,
+            7,
+            12
+          ],
+          "to": [
+            4,
+            13,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            12,
+            7,
+            3
+          ],
+          "to": [
+            13,
+            13,
+            4
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            12,
+            7,
+            12
+          ],
+          "to": [
+            13,
+            13,
+            13
+          ],
+          "material": "metal"
+        }
+      ]
+    ],
+    "lamp": true
+  },
+  "modern_street_lamp": {
+    "cs": "Moderní pouliční lampa",
+    "en": "Modern street lamp",
+    "parts": [
+      [
+        {
+          "from": [
+            5,
+            0,
+            5
+          ],
+          "to": [
+            11,
+            3,
+            11
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            7,
+            3,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            16,
+            9
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            12,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            7,
+            12,
+            2
+          ],
+          "to": [
+            9,
+            14,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            4,
+            11,
+            1
+          ],
+          "to": [
+            12,
+            12,
+            6
+          ],
+          "material": "light"
+        },
+        {
+          "from": [
+            3,
+            12,
+            0
+          ],
+          "to": [
+            13,
+            14,
+            7
+          ],
+          "material": "metal"
+        }
+      ]
+    ],
+    "lamp": true
+  },
+  "manhole": {
+    "cs": "Kanalizační poklop",
+    "en": "Manhole cover",
+    "parts": [
+      [
+        {
+          "from": [
+            1,
+            0,
+            1
+          ],
+          "to": [
+            15,
+            1,
+            15
+          ],
+          "material": "grate"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "roadside_post": {
+    "cs": "Silniční patník",
+    "en": "Roadside delineator",
+    "parts": [
+      [
+        {
+          "from": [
+            6,
+            0,
+            6
+          ],
+          "to": [
+            10,
+            16,
+            10
+          ],
+          "material": "white"
+        },
+        {
+          "from": [
+            5.9,
+            11,
+            5.9
+          ],
+          "to": [
+            10.1,
+            15,
+            10.1
+          ],
+          "material": "dark"
+        },
+        {
+          "from": [
+            7,
+            12,
+            5.8
+          ],
+          "to": [
+            9,
+            14,
+            6
+          ],
+          "material": "orange"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "bollard": {
+    "cs": "Ochranný sloupek",
+    "en": "Protective bollard",
+    "parts": [
+      [
+        {
+          "from": [
+            5,
+            0,
+            5
+          ],
+          "to": [
+            11,
+            2,
+            11
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            6,
+            2,
+            6
+          ],
+          "to": [
+            10,
+            15,
+            10
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            5.9,
+            11,
+            5.9
+          ],
+          "to": [
+            10.1,
+            13,
+            10.1
+          ],
+          "material": "white"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "planter": {
+    "cs": "Městský květináč",
+    "en": "Urban planter",
+    "parts": [
+      [
+        {
+          "from": [
+            2,
+            0,
+            2
+          ],
+          "to": [
+            14,
+            9,
+            14
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            1,
+            9,
+            1
+          ],
+          "to": [
+            15,
+            11,
+            15
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            3,
+            11,
+            3
+          ],
+          "to": [
+            13,
+            11.5,
+            13
+          ],
+          "material": "soil"
+        },
+        {
+          "from": [
+            4,
+            11.5,
+            4
+          ],
+          "to": [
+            12,
+            15,
+            12
+          ],
+          "material": "leaves"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "bicycle_rack": {
+    "cs": "Stojan na kola",
+    "en": "Bicycle rack",
+    "parts": [
+      [
+        {
+          "from": [
+            2,
+            0,
+            7
+          ],
+          "to": [
+            4,
+            13,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            12,
+            0,
+            7
+          ],
+          "to": [
+            14,
+            13,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            13,
+            7
+          ],
+          "to": [
+            14,
+            15,
+            9
+          ],
+          "material": "metal"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "electrical_cabinet": {
+    "cs": "Elektrická rozvodná skříň",
+    "en": "Electrical cabinet",
+    "parts": [
+      [
+        {
+          "from": [
+            2,
+            0,
+            3
+          ],
+          "to": [
+            14,
+            3,
+            13
+          ],
+          "material": "concrete"
+        },
+        {
+          "from": [
+            3,
+            3,
+            4
+          ],
+          "to": [
+            13,
+            16,
+            12
+          ],
+          "material": "cabinet"
+        },
+        {
+          "from": [
+            11,
+            11,
+            3
+          ],
+          "to": [
+            12,
+            14,
+            4
+          ],
+          "material": "dark"
+        }
+      ],
+      [
+        {
+          "from": [
+            3,
+            0,
+            4
+          ],
+          "to": [
+            13,
+            7,
+            12
+          ],
+          "material": "cabinet"
+        },
+        {
+          "from": [
+            2,
+            7,
+            3
+          ],
+          "to": [
+            14,
+            9,
+            13
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            6,
+            2,
+            3.8
+          ],
+          "to": [
+            10,
+            5,
+            4
+          ],
+          "material": "warning"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "bus_shelter": {
+    "cs": "Autobusový přístřešek – modul",
+    "en": "Bus shelter module",
+    "parts": [
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            7,
+            8
+          ],
+          "to": [
+            16,
+            9,
+            13
+          ],
+          "material": "wood"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            16,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            2,
+            8,
+            13
+          ],
+          "to": [
+            14,
+            9,
+            15
+          ],
+          "material": "metal"
+        }
+      ],
+      [
+        {
+          "from": [
+            0,
+            0,
+            13
+          ],
+          "to": [
+            2,
+            5,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            14,
+            0,
+            13
+          ],
+          "to": [
+            16,
+            5,
+            15
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            0,
+            5,
+            0
+          ],
+          "to": [
+            16,
+            7,
+            16
+          ],
+          "material": "roof"
+        }
+      ]
+    ],
+    "lamp": false
+  },
+  "mailbox": {
+    "cs": "Poštovní schránka",
+    "en": "Mailbox",
+    "parts": [
+      [
+        {
+          "from": [
+            7,
+            0,
+            7
+          ],
+          "to": [
+            9,
+            6,
+            9
+          ],
+          "material": "metal"
+        },
+        {
+          "from": [
+            3,
+            6,
+            4
+          ],
+          "to": [
+            13,
+            15,
+            12
+          ],
+          "material": "orange"
+        },
+        {
+          "from": [
+            4,
+            12,
+            3.8
+          ],
+          "to": [
+            12,
+            13,
+            4
+          ],
+          "material": "dark"
+        },
+        {
+          "from": [
+            6,
+            8,
+            3.8
+          ],
+          "to": [
+            10,
+            10,
+            4
+          ],
+          "material": "white"
+        }
+      ]
+    ],
+    "lamp": false
+  }
+}

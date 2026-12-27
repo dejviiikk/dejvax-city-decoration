@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "dejvax_city_decoration_test",
+  "version": "1.0.0",
+  "name": "City Decoration Integration Tests",
+  "environment": "*",
+  "entrypoints": {"fabric-gametest": ["cz.dejvax.citydecoration.FurnitureGameTests"]}
+}

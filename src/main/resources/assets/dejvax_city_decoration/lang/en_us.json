@@ -1,0 +1,17 @@
+{
+  "block.dejvax_city_decoration.wooden_bench": "Wooden bench",
+  "block.dejvax_city_decoration.concrete_bench": "Concrete bench",
+  "block.dejvax_city_decoration.litter_bin": "Litter bin",
+  "block.dejvax_city_decoration.recycling_bin": "Recycling bin",
+  "block.dejvax_city_decoration.railing": "Urban railing",
+  "block.dejvax_city_decoration.street_lamp": "Classic street lamp",
+  "block.dejvax_city_decoration.modern_street_lamp": "Modern street lamp",
+  "block.dejvax_city_decoration.manhole": "Manhole cover",
+  "block.dejvax_city_decoration.roadside_post": "Roadside delineator",
+  "block.dejvax_city_decoration.bollard": "Protective bollard",
+  "block.dejvax_city_decoration.planter": "Urban planter",
+  "block.dejvax_city_decoration.bicycle_rack": "Bicycle rack",
+  "block.dejvax_city_decoration.electrical_cabinet": "Electrical cabinet",
+  "block.dejvax_city_decoration.bus_shelter": "Bus shelter module",
+  "block.dejvax_city_decoration.mailbox": "Mailbox"
+}

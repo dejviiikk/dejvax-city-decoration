@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "dejvax_city_decoration",
+  "version": "${version}",
+  "name": "Dejvax City Decoration",
+  "description": "Urban Furniture — 15 city decorations at a shared metre scale, including working street lamps.",
+  "authors": ["Dejvax"],
+  "contact": {"sources": "https://github.com/dejviiikk/dejvax-city-decoration"},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {"main": ["cz.dejvax.citydecoration.CityDecoration"]},
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "26.3", "java": ">=25", "fabric-api": ">=0.170.0+26.3"}
+}

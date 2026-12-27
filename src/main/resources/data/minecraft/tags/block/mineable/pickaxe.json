@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "dejvax_city_decoration:wooden_bench",
+    "dejvax_city_decoration:concrete_bench",
+    "dejvax_city_decoration:litter_bin",
+    "dejvax_city_decoration:recycling_bin",
+    "dejvax_city_decoration:railing",
+    "dejvax_city_decoration:street_lamp",
+    "dejvax_city_decoration:modern_street_lamp",
+    "dejvax_city_decoration:manhole",
+    "dejvax_city_decoration:roadside_post",
+    "dejvax_city_decoration:bollard",
+    "dejvax_city_decoration:planter",
+    "dejvax_city_decoration:bicycle_rack",
+    "dejvax_city_decoration:electrical_cabinet",
+    "dejvax_city_decoration:bus_shelter",
+    "dejvax_city_decoration:mailbox"
+  ]
+}
